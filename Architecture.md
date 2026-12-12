@@ -1,6 +1,6 @@
 # Architecture
 
-![Les six conteneurs](images/architecture.png)
+![Les six conteneurs](https://raw.githubusercontent.com/wiki/Ahmedht69/projet-rendez-vous/images/architecture.png)
 
 | Conteneur | Image | Port | Rôle |
 |---|---|---|---|
