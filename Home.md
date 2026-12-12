@@ -23,7 +23,6 @@ PlaniRDV est le site de prise de rendez-vous d'un cabinet médical. Les patients
 3. [Utilisation](Utilisation) : le parcours patient et le parcours cabinet
 4. [Monitoring et alertes](Monitoring-et-alertes) : métriques, règles, e-mails, Grafana
 5. [Tests et CI](Tests-et-CI) : les tests, le pipeline et la sécurité
-6. [Démo pas à pas](Démo-pas-à-pas) : le déroulé de la soutenance
 
 ## Le groupe
 
